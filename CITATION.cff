@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Quantifying Fatigue-Induced Drift in Taekwondo Forms"
+message: "If you use this software or pilot preprint, please cite it as below."
+type: software
+authors:
+  - family-names: Modak
+    given-names: Yash
+repository-code: "https://github.com/ymodak25/tkd-drift-analyzer"
+version: "v1.0-preprint"
+date-released: "2026-12-27"

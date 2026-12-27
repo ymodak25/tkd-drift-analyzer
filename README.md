@@ -1,3 +1,6 @@
+## Pilot Preprint
+- **Paper:** [Quantifying Fatigue-Induced Drift in Taekwondo Forms (`paper/preprint.pdf`)](paper/preprint.pdf) *(Preprint — arXiv endorsement pending)*
+
 # 🥋📉 tkd-drift-analyzer
 ### Quantifying Biomechanical Performance Decay         in Martial Arts
 
