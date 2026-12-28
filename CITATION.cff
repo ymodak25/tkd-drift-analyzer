@@ -3,8 +3,8 @@ title: "tkd-drift-analyzer"
 message: "If you use this software or pilot preprint, please cite the paper below."
 type: software
 authors:
-family-names: Modak
-    given-names: Yash
+family-names: "Modak"
+    given-names: "Yash"
 repository-code: "https://github.com"
 version: "v1.0-preprint"
 date-released: "2026-12-27"
@@ -13,8 +13,8 @@ preferred-citation:
   type: unpublished
   title: "Quantifying Fatigue-Induced Drift in Taekwondo Forms"
   authors:
-family-names: Modak
-      given-names: Yash
+family-names: "Modak"
+      given-names: "Yash"
   year: 2026
+  status: preprint
   url: "https://github.com"
-  notes: "Preprint (arXiv endorsement pending); prepared for submission to the Journal of Emerging Investigators"
