@@ -161,3 +161,5 @@ The system operates through a multi‑stage pipeline designed to minimize human 
 - Removed legacy webcam/live tracking; workflow now focuses on pairwise video comparison.
 
 ---
+
+[![License: CC BY 4.0](https://shields.io)](https://creativecommons.org/licenses/by/4.0/)
